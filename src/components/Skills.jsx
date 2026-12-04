@@ -64,7 +64,7 @@ const Skills = () => {
         <h2>My Expertise</h2>
 
         <p>
-          Building complete web applications with React, Python and PostgreSQL, from responsive interfaces to secure REST APIs.
+          Building complete web applications and Gen AI solutions with React, Python and PostgreSQL, from responsive interfaces to RAG chatbots and AI agents.
         </p>
 
       </div>

@@ -9,7 +9,6 @@ import Education from "./components/Education";
 import WorkingExperience from "./components/WorkingExperience";
 import Testimonials from "./components/Testimonials";
 import Contact from "./components/Contact";
-import CurrentlyBuilding from "./components/CurrentlyBuilding";
 import Admin from "./components/Admin";
 
 import Footer from "./components/Footer";
@@ -45,7 +44,7 @@ function App() {
       <WorkingExperience />
       <Testimonials />
       <Contact />
-      <CurrentlyBuilding />
+      
 
       <Footer />
     </>

@@ -17,18 +17,18 @@ const About = () => {
             <span className="about-number">01</span>
 
             <h2>
-              Building Digital
+              Building Intelligent Digital Experiences.
               <br />
               Experiences.
             </h2>
           </div>
 
           <p>
-           I am a Full Stack Developer trained in Generative AI. I build responsive, user-friendly web applications with React on the frontend and Python, Django and FastAPI on the backend, with PostgreSQL for data storage.
+           I am a Gen AI Python Full Stack Developer. I build responsive web applications with React on the frontend and Python, Django and FastAPI on the backend, and add AI features like RAG chatbots and AI agents using LLMs, LangChain and LangGraph.
           </p>
 
           <p>
-            I enjoy taking an idea from design to deployment, building REST APIs, authentication and admin dashboards along with clean interfaces. I am continuously improving my skills in React, Python and modern web technologies to build practical digital solutions.
+           I enjoy taking an idea from design to deployment, building REST APIs, authentication, admin dashboards and AI-powered features. I have completed my Gen AI Python Full Stack course and built projects like an IT Helpdesk Agent and an AI-powered pooja store.
           </p>
 
           {/* ================================
@@ -38,7 +38,7 @@ const About = () => {
 
             <div className="about-detail-row">
               <span>Role</span>
-              <p>Full Stack & Gen AI Developer</p>
+              <p>Gen AI Python Full Stack Developer</p>
             </div>
 
             <div className="about-detail-row">
@@ -105,14 +105,14 @@ const About = () => {
                 <div className="why-hire-item">
                   <span>✓</span>
                   <p>
-                    Full stack development with React, FastAPI and PostgreSQL
+                    Full stack development with React, FastAPI, Django and PostgreSQL
                   </p>
                 </div>
 
                 <div className="why-hire-item">
                   <span>✓</span>
                   <p>
-                    Built and deployed full stack apps with REST APIs
+                    Built and deployed Gen AI apps with RAG, LangGraph and AI agents
                   </p>
                 </div>
 

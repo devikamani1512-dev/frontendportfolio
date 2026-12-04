@@ -30,7 +30,7 @@ const Education = () => {
       title: "Gen AI Python Full Stack Development",
       institution: "Vetri Technology Solution",
       year: "July 2026 - November 2026",
-      score: "Internship Started: 24 August 2026",
+      score: "Course Completed: December 2026",
       icon: "💻",
     },
   ];

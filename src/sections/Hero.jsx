@@ -213,11 +213,11 @@ const Hero = () => {
             </h1>
 
             <h2>
-              Full Stack & Gen AI Developer
+              Gen AI Python Full Stack Developer
             </h2>
 
             <p className="hero-description">
-             Full Stack Developer who builds responsive React frontends and Python backends using Django, FastAPI and PostgreSQL. I create and deploy complete web applications, from REST APIs and authentication to clean, user-friendly interfaces. I am also trained in Generative AI, including LLMs, RAG, machine learning and deep learning, and I am now applying it to build AI-powered applications.
+             Gen AI Python Full Stack Developer who builds React frontends and Python backends with Django, FastAPI and PostgreSQL, and ships AI applications using LLMs, RAG, LangChain, LangGraph, vector databases and AI agents. I take products from REST APIs and authentication to deployed, production-ready apps.
             </p>
 
 
