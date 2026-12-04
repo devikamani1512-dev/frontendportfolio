@@ -18,8 +18,8 @@ const About = () => {
 
             <h2>
               Building Intelligent Digital Experiences.
-              <br />
-              Experiences.
+              
+      
             </h2>
           </div>
 

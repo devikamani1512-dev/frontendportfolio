@@ -3,6 +3,7 @@ import time
 from collections import defaultdict
 from contextlib import asynccontextmanager, contextmanager
 from datetime import datetime, timedelta, timezone
+import httpx
 
 import jwt
 import psycopg
@@ -406,8 +407,32 @@ def delete_experience(eid: int):
 
 @app.post("/contact")
 def contact(msg: Message):
-    insert_row("messages", msg.model_dump())
+    data = msg.model_dump()
+    insert_row("messages", data)
+    send_email_notification(data)
     return {"status": "received"}
+
+def send_email_notification(data):
+    key = os.getenv("BREVO_API_KEY")
+    sender = os.getenv("BREVO_SENDER")
+    to = os.getenv("NOTIFY_EMAIL")
+    if not (key and sender and to):
+        return
+    try:
+        httpx.post(
+            "https://api.brevo.com/v3/smtp/email",
+            headers={"api-key": key, "content-type": "application/json"},
+            json={
+                "sender": {"name": "Portfolio", "email": sender},
+                "to": [{"email": to}],
+                "replyTo": {"email": data["email"], "name": data["name"]},
+                "subject": f"New portfolio message: {data['subject'] or 'No subject'}",
+                "textContent": f"From: {data['name']} ({data['email']})\n\n{data['message']}",
+            },
+            timeout=10,
+        )
+    except Exception:
+        pass
 
 
 @app.get("/admin/messages", dependencies=[Depends(require_admin)])
