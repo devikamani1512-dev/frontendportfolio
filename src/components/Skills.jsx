@@ -58,13 +58,13 @@ const Skills = () => {
       <div className="skills-heading">
 
         <span className="skills-label">
-          SPECIALIZATIONS
+          FULL STACK + GEN AI
         </span>
 
-        <h2>My Expertise</h2>
+        <h2>Where Full Stack Meets Gen AI</h2>
 
         <p>
-          Building complete web applications and Gen AI solutions with React, Python and PostgreSQL, from responsive interfaces to RAG chatbots and AI agents.
+          I build the whole product, from React interfaces and Python APIs to AI features like RAG chatbots and agents that make it smarter.
         </p>
 
       </div>
