@@ -45,12 +45,11 @@ const Education = () => {
         </span>
 
         <h2>
-          Education & Qualification
+         From Textile Technology to Gen AI 
         </h2>
 
         <p>
-          My academic journey and educational qualifications that have
-          supported my professional growth.
+          My journey from textile production and teaching into software development, backed by continuous learning.
         </p>
 
       </div>

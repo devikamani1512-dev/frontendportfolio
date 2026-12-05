@@ -55,11 +55,10 @@ const WorkingExperience = () => {
       <div className="experience-heading">
         <span className="experience-label">MY EXPERIENCE</span>
 
-        <h2>Working Experience</h2>
+        <h2>Where I've Worked & Grown</h2>
 
         <p>
-          My professional experience in textile production and
-          education.
+          From textile production and teaching to a Gen AI internship, the roles that built my discipline and my skills.
         </p>
       </div>
 

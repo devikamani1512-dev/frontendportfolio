@@ -19,8 +19,7 @@ const Footer = () => {
           </h2>
 
           <p>
-             Full Stack &amp; Gen AI Developer building responsive and user-friendly
-  digital experiences.
+             Gen AI Python Full Stack Developer building intelligent, user-friendly web applications with React, Python and AI.
           </p>
 
         </div>

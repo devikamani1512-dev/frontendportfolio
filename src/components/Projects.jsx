@@ -154,10 +154,10 @@ const Projects = () => {
           MY WORK
         </span>
 
-        <h2>My Projects</h2>
+        <h2>Projects I've Built & Shipped</h2>
 
         <p>
-          A showcase of my full stack and frontend projects, built with React, Python and PostgreSQL.
+          Full stack and Gen AI projects, from React frontends and REST APIs to RAG chatbots and AI agents, all deployed live.
         </p>
 
       </div>

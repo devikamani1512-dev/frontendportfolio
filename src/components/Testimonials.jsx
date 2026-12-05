@@ -32,8 +32,7 @@ const Testimonials = () => {
         <h2>What People Say About My Work</h2>
 
         <p>
-          Professional feedback based on my experience in textile
-          production and education.
+          Feedback from my colleagues and students, from my years in textile production and education.
         </p>
       </div>
 

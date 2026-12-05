@@ -147,8 +147,7 @@ const Contact = () => {
         </h2>
 
         <p>
-          Have a project or opportunity in mind? Feel free to get in touch
-          with me.
+          Hiring or have a project in mind? Send me a message and I will get back to you soon.
         </p>
 
       </div>
@@ -169,8 +168,7 @@ const Contact = () => {
           </h3>
 
           <p>
-            I am always interested in learning new technologies,
-            working on frontend projects and exploring new opportunities.
+            I am a Gen AI Python Full Stack Developer open to new opportunities. Whether it is a full stack project, a Gen AI application or a job opening, feel free to reach out.
           </p>
 
 
